@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router';
 import PlayaView from '@/views/playas/PlayaView.vue';
 import MainPage from '@/views/MainPage.vue';
 import Map from '@/views/Map.vue';
+import EstadisticasView from '@/views/EstadisticasView.vue';
 
 
 const routes = [
@@ -14,6 +15,11 @@ const routes = [
         path: '/map',
         name: 'Map',
         component: Map,
+    },
+    {
+        path: '/estadisticas',
+        name: 'Estadisticas',
+        component: EstadisticasView,
     },
     {
         path: '/playas/:playa?',

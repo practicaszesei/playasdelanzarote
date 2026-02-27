@@ -9,10 +9,10 @@
 <template>
     <NavHeader/>
 
-    <main class="flex justify-between">
+    <main class="flex justify-center">
         <SideBar/>
         
-        <section v-if="datosPlaya" class="w-401.25 text-2xl backdrop-brightness-20  text-white text-center">
+        <section v-if="datosPlaya" class="relative left-37.5 top-10 w-290 h-[60vh] rounded-xl text-2xl text-white text-center">
             <div class="bg-[#3e91ab] w-fit mx-auto py-1 mb-4">
                 <p class="my-8">Nombre: {{ datosPlaya.Nombre }}</p>
                 <p class="my-8">Término: {{ datosPlaya.Término_M }}</p>
@@ -32,12 +32,9 @@
                 <p class="my-8">Forma de acceso: {{ datosPlaya.Forma_de_a }}</p>
             </div>
         </section>
-        <p v-else>Playa no encontrada</p>
     </main>
 </template>
 
 <style scoped>
-    main {
-        background-image: url('../public/playa.webp');
-    }
+
 </style>

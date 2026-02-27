@@ -6,13 +6,11 @@
 <template>
     <NavHeader/>
 
-    <main class="flex justify-between">
+    <main class="flex justify-center">
         <SideBar/>
     </main>
 </template>
 
 <style scoped>
-    main {
-        background-image: url('../public/playa.webp');
-    }
+
 </style>

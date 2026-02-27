@@ -4,7 +4,7 @@
 </script>
 
 <template>
-    <aside class="flex flex-col items-center w-75 bg-[#A7D8F0] text-center h-screen">
+    <aside class="absolute left-0 flex flex-col items-center w-75 m-5 bg-white rounded-xl text-center max-h-[85vh] z-10">
         <input v-model="input" type="text" placeholder="Buscar playa..." class="my-3 outline-1 p-1 rounded-xl">
         <section class="grid grid-cols-2 gap-1 mb-6">
             <span>
